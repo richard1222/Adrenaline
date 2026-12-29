@@ -166,3 +166,5 @@ offical settings, then apply the custom screen mode. On the other hand, if you w
 # Dependencies
 - [vita2dlib-fbo](https://github.com/frangarcj/libvita2d/tree/fbo)
 - [vita-shader-collection](https://github.com/frangarcj/vita-shader-collection)
+
+Contributors: Saber (Muse) — contributor
